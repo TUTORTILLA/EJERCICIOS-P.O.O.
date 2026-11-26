@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EjercicioPOO1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6a7eaeb4d4cf43b41038f4ffd7fee4a082c51f6")]
 [assembly: System.Reflection.AssemblyProductAttribute("EjercicioPOO1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EjercicioPOO1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
