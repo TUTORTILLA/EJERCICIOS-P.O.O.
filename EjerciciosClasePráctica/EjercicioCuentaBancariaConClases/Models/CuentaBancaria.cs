@@ -27,6 +27,10 @@ public class CuentaBancaria
     //COMPORTAMIENTOS
     //=================================================
 
+    public string GetDNI()
+    {
+        return _dni;
+    }
     public void SetDNI(string dni)
     {
         string patrónDNI = @"^[0-9]{8}[A-Za-z]$";
