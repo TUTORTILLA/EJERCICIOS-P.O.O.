@@ -1,0 +1,15 @@
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.AssemblyInfoInputs.cache
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.AssemblyInfo.cs
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.csproj.CoreCompileInputs.cache
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.sourcelink.json
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\bin\Debug\net10.0\EjercicioCuentaBancariaConClases.exe
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\bin\Debug\net10.0\EjercicioCuentaBancariaConClases.deps.json
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\bin\Debug\net10.0\EjercicioCuentaBancariaConClases.runtimeconfig.json
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\bin\Debug\net10.0\EjercicioCuentaBancariaConClases.dll
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\bin\Debug\net10.0\EjercicioCuentaBancariaConClases.pdb
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.dll
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\refint\EjercicioCuentaBancariaConClases.dll
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.pdb
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\EjercicioCuentaBancariaConClases.genruntimeconfig.cache
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\Ejercicios\EjercicioCuentaBancariaConClases\obj\Debug\net10.0\ref\EjercicioCuentaBancariaConClases.dll
