@@ -1,5 +1,0 @@
-HOLA HOLA HOLA PA TI MI COLA
-<<<<<<< HEAD
-=======
-MODIFICACIÓN 2
->>>>>>> Hola
