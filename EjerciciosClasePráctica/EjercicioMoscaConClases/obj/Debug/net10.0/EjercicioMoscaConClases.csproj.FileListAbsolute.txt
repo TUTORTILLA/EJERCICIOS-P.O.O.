@@ -1,0 +1,15 @@
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\bin\Debug\net10.0\EjercicioMoscaConClases.exe
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\bin\Debug\net10.0\EjercicioMoscaConClases.deps.json
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\bin\Debug\net10.0\EjercicioMoscaConClases.runtimeconfig.json
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\bin\Debug\net10.0\EjercicioMoscaConClases.dll
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\bin\Debug\net10.0\EjercicioMoscaConClases.pdb
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.AssemblyInfoInputs.cache
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.AssemblyInfo.cs
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.csproj.CoreCompileInputs.cache
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.sourcelink.json
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.dll
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\refint\EjercicioMoscaConClases.dll
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.pdb
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\EjercicioMoscaConClases.genruntimeconfig.cache
+C:\Users\izann\FP DAW 1º\PROGRAMACIÓN\EJERCICIOS-POO\EjerciciosClasePráctica\EjercicioMoscaConClases\obj\Debug\net10.0\ref\EjercicioMoscaConClases.dll
